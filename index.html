@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sola Church 옥빌</title>
+<meta name="claude:search" content="Sola Church 홈페이지, 한국어와 영어 선택 가능 (Korean and English). 옥빌에 새로 세워지는 교회의 웹사이트로, 수채화 참나무 첫 화면, 2027년 1월 17일 첫 예배 안내와 시간·장소, 이름의 뜻, 30초 영상, 목회자 소개, 기도제목, 연락처가 있다. Church website with service times, pastor and prayer topics.">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Hahmlet:wght@500;700;800&display=swap">
+<style>
+:root{color-scheme:light;--forest:#1f3b2a;--sun:#f2b844;--sky:#d5e8ea;--blue:#142f7c;--ink:#1c2a22;--brick:#a13a22;--out:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--forest);color:var(--ink);font:17px/1.75 "Gowun Dodum","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+h1,h2,h3,.btn,nav a{font-family:Hahmlet,"Apple SD Gothic Neo","Malgun Gothic",serif}
+h1,h2,h3{margin:0;line-height:1.24;letter-spacing:-.03em;text-wrap:balance}
+h2{font-weight:800;font-size:clamp(1.9rem,1.2rem + 2.6vw,3.25rem)}
+p{margin:0;text-wrap:pretty}
+.n{white-space:nowrap}
+html[lang=en] .k,html[lang=ko] .e{display:none}
+a{color:inherit;text-underline-offset:.28em;text-decoration-thickness:.09em}
+::selection{background:var(--sun);color:var(--ink)}
+:focus-visible{outline:3px solid var(--brick);outline-offset:4px;border-radius:4px}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+.band{position:relative;padding-block:clamp(72px,9vw,128px)}
+.band::before{content:"";position:absolute;inset:auto 0 calc(100% - 2px);height:clamp(34px,5vw,76px);background:var(--edge) center bottom/100% 100% no-repeat;pointer-events:none}
+.tube{display:inline-flex;align-items:center;gap:10px;min-height:48px;margin-top:18px;padding:8px 22px 8px 18px;border:2px solid currentColor;border-radius:999px;text-decoration:none;white-space:nowrap;transition:background .25s var(--out)}.tube:hover{background:#ffffff1f}.tube svg{width:16px;height:16px;fill:var(--sun)}footer .tube{margin-top:12px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;height:min(100svh,62vw);min-height:560px;max-height:1040px;background:#b9d0d5;overflow:hidden}
+.art,.art video,.art img{position:absolute;inset:0;width:100%;height:100%}
+.art video,.art img{object-fit:cover;object-position:72% 62%}
+.art img{opacity:0}.still .art img{opacity:1}.still .art video{visibility:hidden}
+.top{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:22px}
+.logo{display:block;flex:none}.logo img{display:block;width:clamp(116px,10.5vw,158px);height:auto}
+nav{display:flex;gap:4px}
+nav a{white-space:nowrap;padding:10px 14px;font-weight:500;font-size:1rem;text-decoration:none;border-radius:999px;transition:background .25s var(--out)}
+nav a:hover{background:#ffffff8c}
+.top nav{margin-left:auto}
+.lang{display:flex;flex:none;padding:3px;border-radius:999px;background:#ffffff99}
+.lang button{white-space:nowrap;min-height:36px;padding:4px 13px;border:0;border-radius:999px;background:none;color:var(--ink);font:inherit;font-size:.9rem;line-height:1.2;cursor:pointer;transition:background .25s var(--out)}
+.lang button:hover{background:#ffffffb3}.lang button[aria-pressed=true]{background:var(--blue);color:#fff}
+[lang=en] .say h1{font-size:clamp(2.1rem,3.4vw,3.5rem)}
+.say{position:relative;z-index:2;padding-top:clamp(16px,4.6vw,76px)}
+.say>*{max-width:min(37vw,500px)}
+h1{font-weight:800;font-size:clamp(2.1rem,3.9vw,4rem);line-height:1.18}
+.say p{margin-top:clamp(12px,1.5vw,22px);font-size:clamp(1rem,1.3vw,1.18rem);line-height:1.7;max-width:min(35vw,430px)}
+.act{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:clamp(16px,2vw,30px)}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:10px 28px;border:0;border-radius:999px;background:var(--blue);color:#fff;font-weight:700;font-size:1.06rem;text-decoration:none;cursor:pointer;transition:background .25s var(--out),translate .35s var(--out)}
+.btn:hover{background:#2046ab;translate:0 -2px}.btn:active{translate:0 0}
+.act svg{width:16px;height:16px;fill:currentColor;margin-right:8px}
+.act a:not(.btn){display:inline-flex;align-items:center;min-height:44px}
+@media(max-aspect-ratio:1/1),(max-width:820px){
+.hero{height:auto;max-height:none;min-height:0;background:#a5bfca}
+.art{position:relative;inset:auto;aspect-ratio:1000/1000;margin-top:-13vw;-webkit-mask:linear-gradient(#0000,#000 22%);mask:linear-gradient(#0000,#000 22%)}
+.art video,.art img{object-position:50% 40%}
+.say{padding-top:4vw}.say>*{max-width:34rem}.say p{max-width:32rem;font-size:1.06rem}
+h1{font-size:clamp(2.15rem,8.6vw,3.6rem)}
+.top{padding-block:14px}
+}
+@media(max-width:520px){nav a{padding:12px 9px;font-size:.95rem}.top{gap:8px}.wrap{width:calc(100% - 36px)}}
+@media(max-width:1000px){nav a.x{display:none}}
+@media(max-width:520px){.lang button{padding:4px 10px;font-size:.85rem;min-height:40px}.logo img{width:96px}nav{gap:0}nav a{padding:12px 6px!important}nav a:last-child{display:none}}
+@media(max-width:350px){nav{display:none}}
+</style>
+<header class="hero" id="top">
+  <div class="wrap top">
+    <a class="logo" href="#top"><img src="img/logo-blue.webp" width="900" height="436" alt="Sola Church"></a>
+    <nav data-ko="주요 메뉴" data-en="Main menu" aria-label="주요 메뉴"><a href="#visit"><span class="k" lang="ko">예배 안내</span><span class="e" lang="en">Visit</span></a><a href="#name" class="x"><span class="k" lang="ko">이름의 뜻</span><span class="e" lang="en">Our name</span></a><a href="#film" class="x"><span class="k" lang="ko">영상</span><span class="e" lang="en">Film</span></a><a href="#pastor" class="x"><span class="k" lang="ko">목회자</span><span class="e" lang="en">Pastor</span></a><a href="#pray" class="x"><span class="k" lang="ko">기도</span><span class="e" lang="en">Prayer</span></a><a href="#contact"><span class="k" lang="ko">연락처</span><span class="e" lang="en">Contact</span></a></nav>
+    <div class="lang" role="group" aria-label="언어 Language"><button type="button" data-l="ko" lang="ko" aria-pressed="true">한국어</button><button type="button" data-l="en" lang="en" aria-pressed="false">English</button></div>
+  </div>
+  <div class="wrap say">
+    <h1><span class="k" lang="ko">옥빌에 새 교회를 심고 있습니다</span><span class="e" lang="en">Planting a new church in Oakville</span></h1>
+    <p><span class="k" lang="ko">한국어 예배로 시작해 모든 이웃을 맞이합니다. <span class="n">첫 예배는</span> <span class="n">2027년 1월 17일</span> 주일 <span class="n">오후 3시 30분</span>입니다.</span><span class="e" lang="en">We begin with worship in Korean, and every neighbour is welcome. Our first service is Sunday, <span class="n">January 17, 2027</span> at <span class="n">3:30 p.m.</span></span></p>
+    <div class="act">
+      <a class="btn" href="#visit"><span class="k" lang="ko">첫 예배 안내</span><span class="e" lang="en">First service details</span></a>
+      <a href="#film" id="play"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.6v14.8c0 .8.9 1.3 1.6.9l11-7.4c.6-.4.6-1.3 0-1.7l-11-7.4C5.9 1.3 5 1.8 5 2.6z"/></svg><span class="k" lang="ko">30초 영상 보기</span><span class="e" lang="en">Watch the 30-second film</span></a>
+    </div>
+  </div>
+  <div class="art" role="img" aria-label="호숫가 언덕의 큰 참나무 아래에 여러 이웃이 나란히 서 있는 수채화" data-ko="호숫가 언덕의 큰 참나무 아래에 여러 이웃이 나란히 서 있는 수채화" data-en="Watercolour of many neighbours standing together under a large oak on a hill by the lake">
+    <img alt="" id="last" src="img/last-w.jpg"><video id="grow" muted playsinline preload="auto"></video>
+  </div>
+</header>
+
+<style>
+#visit{--edge:url(img/edge-blue.png);background:var(--blue);color:#eef2ff}
+#visit :focus-visible{outline-color:var(--sun)}
+#visit .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:end}
+#visit h2{font-size:clamp(1.5rem,1.1rem + 1.2vw,2.1rem);font-weight:700;color:#cdd8fb}
+#visit time{display:block;font:800 clamp(2.2rem,1.1rem + 4.6vw,4.9rem)/1.16 Hahmlet,serif;letter-spacing:-.04em;margin-top:12px}
+#visit time .n{display:block;color:var(--sun)}
+html[lang=en] #visit time{font-size:clamp(2.1rem,1rem + 3.5vw,4rem)}
+#visit .next{margin-top:22px;font-size:1.12rem}
+#visit h3{font-weight:700;font-size:1.3rem;color:#cdd8fb}
+#visit address{font:700 clamp(1.45rem,1.1rem + 1.2vw,2rem)/1.4 Hahmlet,serif;letter-spacing:-.02em;margin-top:8px}
+#visit .act{margin-top:20px}
+#visit .btn{background:var(--sun);color:#1b2350}#visit .btn:hover{background:#ffd06a}
+#copy{min-height:48px;padding:8px 20px;border:2px solid #9fb2ee;border-radius:999px;background:none;color:inherit;font:inherit;cursor:pointer;transition:background .25s var(--out)}
+#copy:hover{background:#ffffff1f}
+@media(max-width:820px){#visit .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="visit">
+  <div class="wrap">
+    <div><h2><span class="k" lang="ko">첫 예배에 초대합니다</span><span class="e" lang="en">Join us for our first service</span></h2>
+      <time datetime="2027-01-17T15:30-05:00"><span class="k" lang="ko">1월 17일 주일<span class="n">오후 3시 30분</span></span><span class="e" lang="en">Sunday, January 17<span class="n">3:30 p.m.</span></span></time>
+      <p class="next"><span class="k" lang="ko"><span class="n">1월 24일부터는</span> 매 주일 <span class="n"><strong>오후 2시</strong>에</span> 예배드립니다.</span><span class="e" lang="en">From January 24, we meet every Sunday at <strong class="n">2:00 p.m.</strong></span></p></div>
+    <div><h3><span class="k" lang="ko">예배 장소</span><span class="e" lang="en">Where we meet</span></h3>
+      <address>340 Rebecca St<br>Oakville, ON L6K 1K3</address>
+      <div class="act"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=340+Rebecca+St+Oakville+ON+L6K+1K3" target="_blank" rel="noopener"><span class="k" lang="ko">지도에서 보기</span><span class="e" lang="en">Open in Maps</span></a><button id="copy" type="button" aria-live="polite"><span class="k" lang="ko">주소 복사</span><span class="e" lang="en">Copy address</span></button></div></div>
+  </div>
+</section>
+
+<style>
+#name{--edge:url(img/edge-sun.png);background:var(--sun)}
+#name .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(32px,6vw,96px)}
+#name p{margin-top:20px;max-width:26rem}
+#name ul{list-style:none;margin:0;padding:0}
+#name li{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0 24px;padding-block:clamp(10px,1.2vw,16px);border-bottom:2px solid #1c2a2238}
+#name li:first-child{padding-top:0}
+#name b{font:800 clamp(1.7rem,1rem + 2.7vw,3rem)/1.25 Hahmlet,serif;letter-spacing:-.035em}
+#name i{font-style:normal}
+@media(max-width:820px){#name .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="name">
+  <div class="wrap">
+    <div><h2><span class="k" lang="ko">Sola는 <span class="n">‘오직’이라는</span> 뜻입니다</span><span class="e" lang="en">Sola means <span class="n">‘alone’</span></span></h2><p><span class="k" lang="ko">종교개혁이 붙든 다섯 가지 ‘오직’에서 이름을 가져왔습니다. 복음에 뿌리내리고, 소금과 빛으로 살아가겠습니다.</span><span class="e" lang="en">Our name comes from the five solas of the Reformation. As a church, this is how we want to live:</span></p><p lang="en">Rooted in the Gospel. Living as Salt and Light.</p></div>
+    <ul>
+      <li><b><span class="k" lang="ko">오직 성경</span><span class="e" lang="en">Scripture alone</span></b><i lang="la">Sola Scriptura</i></li>
+      <li><b><span class="k" lang="ko">오직 믿음</span><span class="e" lang="en">Faith alone</span></b><i lang="la">Sola Fide</i></li>
+      <li><b><span class="k" lang="ko">오직 은혜</span><span class="e" lang="en">Grace alone</span></b><i lang="la">Sola Gratia</i></li>
+      <li><b><span class="k" lang="ko">오직 그리스도</span><span class="e" lang="en">Christ alone</span></b><i lang="la">Solus Christus</i></li>
+      <li><b><span class="k" lang="ko">오직 하나님께 영광</span><span class="e" lang="en">Glory to God alone</span></b><i lang="la">Soli Deo Gloria</i></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+#film{--edge:url(img/edge-forest.png);background:var(--forest);color:#eef3e6}
+#film .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.3fr);gap:clamp(28px,4vw,64px);align-items:end}
+#film p{margin-top:18px;color:#cfdcc6}
+#film video{display:block;width:100%;aspect-ratio:16/9;background:#f1e9da;border-radius:6px}
+#film :focus-visible{outline-color:var(--sun)}
+@media(max-width:820px){#film .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="film">
+  <div class="wrap">
+    <div><h2><span class="k" lang="ko">도토리 <span class="n">한 알에서</span> 시작합니다</span><span class="e" lang="en">It begins with <span class="n">one acorn</span></span></h2><p><span class="k" lang="ko">옥빌(Oakville)의 이름에는 <span class="n">참나무(oak)가</span> 들어 있습니다. 작은 씨앗이 은혜로 자라 이웃이 모이는 나무가 되기를 바라는 마음을 30초에 담았습니다.</span><span class="e" lang="en">There is an oak in the name Oakville. In 30 seconds, this film shares our hope that a small seed will grow by grace into a tree where neighbours gather.</span></p><a class="tube" href="https://www.youtube.com/channel/UCTR-Vw4X6ky1jg4d2Bn0NDg" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.6v14.8c0 .8.9 1.3 1.6.9l11-7.4c.6-.4.6-1.3 0-1.7l-11-7.4C5.9 1.3 5 1.8 5 2.6z"/></svg><span class="k" lang="ko">유튜브 채널 보기</span><span class="e" lang="en">Our YouTube channel</span></a></div>
+    <video id="movie" controls playsinline preload="none" poster="img/poster2.jpg" src="img/film2.mp4" aria-label="Sola Church 30초 소개 영상, 한글 자막 포함" data-ko="Sola Church 30초 소개 영상, 한글 자막 포함" data-en="30-second Sola Church film with English subtitles"></video>
+  </div>
+</section>
+
+<style>
+#steps{--edge:url(img/edge-sky.png);background:var(--sky)}
+#steps ol{list-style:none;margin:clamp(20px,3vw,40px) 0 0;padding:0;display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1fr) minmax(0,1.5fr);gap:clamp(16px,3vw,48px);align-items:end}
+#steps img{display:block;width:100%;height:auto}
+#steps h3{margin-top:14px;font-weight:700;font-size:clamp(1.25rem,1rem + .8vw,1.7rem)}
+#steps li p{margin-top:6px;max-width:24rem;min-height:3.5em}
+@media(max-width:820px){#steps ol{grid-template-columns:minmax(0,1fr);gap:36px}#steps li p{min-height:0}#steps li:nth-child(1) img{width:52%}#steps li:nth-child(2) img{width:74%}}
+</style>
+<section class="band" id="steps">
+  <div class="wrap">
+    <h2><span class="k" lang="ko">천천히, 뿌리부터 자라겠습니다</span><span class="e" lang="en">Growing slowly, from the roots</span></h2>
+    <ol>
+      <li><img src="img/acorn.webp" width="720" height="339" alt="흙 위에 놓인 도토리" data-ko="흙 위에 놓인 도토리" data-en="An acorn on the soil" loading="lazy"><h3><span class="k" lang="ko">지금, 준비합니다</span><span class="e" lang="en">Now, we prepare</span></h3><p><span class="k" lang="ko">기도하며 1월 17일 첫 예배를 준비하고 있습니다.</span><span class="e" lang="en">We are praying and preparing for our first service on January 17.</span></p></li>
+      <li><img src="img/young.webp" width="720" height="461" alt="어린 참나무 곁에 선 한 가정" data-ko="어린 참나무 곁에 선 한 가정" data-en="A family beside a young oak" loading="lazy"><h3><span class="k" lang="ko">한국어 예배로 시작합니다</span><span class="e" lang="en">We begin in Korean</span></h3><p><span class="k" lang="ko">우리말로 예배하지만, 한인만을 위한 교회는 아닙니다.</span><span class="e" lang="en">Our worship is in Korean, but this church is not only for Koreans.</span></p></li>
+      <li><img src="img/full.webp" width="1100" height="734" alt="크게 자란 참나무 아래 모인 여러 이웃" data-ko="크게 자란 참나무 아래 모인 여러 이웃" data-en="Many neighbours gathered under a full-grown oak" loading="lazy"><h3><span class="k" lang="ko">영어 예배와 다문화 사역으로 넓혀 갑니다</span><span class="e" lang="en">We grow into English worship and multicultural ministry</span></h3><p><span class="k" lang="ko">언어와 문화가 다른 이웃도 함께 예배하는 교회를 꿈꿉니다.</span><span class="e" lang="en">We hope to be a church where neighbours of every language and culture worship together.</span></p></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+#pastor{--edge:url(img/edge-leaf.png);background:#b7c77c}
+#pastor .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(20px,6vw,96px)}
+#pastor h2{font-size:clamp(1.5rem,1.1rem + 1.2vw,2.1rem);font-weight:700}
+#pastor h3{font-weight:800;font-size:clamp(2.1rem,1.2rem + 3vw,3.7rem)}
+#pastor p{margin-top:14px;font-size:1.12rem;max-width:36rem}
+#pastor h3+p{margin-top:22px}
+@media(max-width:820px){#pastor .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="pastor">
+  <div class="wrap">
+    <h2><span class="k" lang="ko">목회자 소개</span><span class="e" lang="en">Our pastor</span></h2>
+    <div><h3><span class="k" lang="ko">이건우 목사</span><span class="e" lang="en">Rev. Geonwoo Lee</span></h3>
+      <p><span class="k" lang="ko">총신대학교 신학대학원 M.Div.</span><span class="e" lang="en">M.Div., Chongshin Theological Seminary, Chongshin University</span></p>
+      <p><span class="k" lang="ko">대한예수교장로회 <span class="n">강일교회와</span> 남서울노회 파송선교사</span><span class="e" lang="en">Missionary sent by Gangil Presbyterian Church and Nam Seoul Presbytery, Presbyterian Church in Korea</span></p>
+      <p><span class="k" lang="ko">장미림 씨의 남편이며, <span class="n">두 아들의</span> 아버지</span><span class="e" lang="en">Husband of Mirim Jang and father of two sons</span></p>
+    </div>
+  </div>
+</section>
+
+<style>
+#pray{--edge:url(img/edge-blue.png);background:var(--blue);color:#eef2ff;padding-bottom:0}
+#pray :focus-visible{outline-color:var(--sun)}
+#pray .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(28px,6vw,96px)}
+#pray ol{margin:0;padding-left:1.5em;display:grid;gap:clamp(20px,2.4vw,32px)}
+#pray li::marker{color:var(--sun)}
+#pray li{padding-left:.2em;font:500 clamp(1.25rem,1rem + 1vw,1.75rem)/1.55 Hahmlet,serif;letter-spacing:-.025em;text-wrap:pretty}
+footer{margin-top:clamp(72px,9vw,120px);padding-block:clamp(40px,5vw,64px);background:#0d2160;color:#dbe3ff}
+#pray footer .wrap{grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,auto));gap:32px clamp(28px,4vw,64px);align-items:start}
+footer .logo img{width:min(240px,60vw)}
+footer h3{font-weight:700;font-size:1.1rem;color:#fff}
+footer p{margin-top:6px}footer p a{display:inline-block;padding-block:5px}
+@media(max-width:1000px){#pray footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){#pray footer .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){#pray .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="pray">
+  <div class="wrap">
+    <h2><span class="k" lang="ko">함께 기도해 주세요</span><span class="e" lang="en">Please pray with us</span></h2>
+    <ol>
+      <li><span class="k" lang="ko">하나님께서 예비하신 영혼들이 모여, 기쁨으로 예배드리는 교회가 되게 하소서.</span><span class="e" lang="en">That those God has prepared will gather and worship Him with joy.</span></li>
+      <li><span class="k" lang="ko">말씀에 깊이 뿌리내려 성도들의 삶을 견고히 세우는 교회가 되게 하소서.</span><span class="e" lang="en">That we will be deeply rooted in the Word, building up the lives of His people.</span></li>
+      <li><span class="k" lang="ko">은혜를 충만히 누림으로 또 다른 교회를 세워가는 선교적 공동체가 되게 하소서.</span><span class="e" lang="en">That, filled with His grace, we will be a missional community that plants other churches.</span></li>
+    </ol>
+  </div>
+  <footer id="contact"><div class="wrap">
+    <a class="logo" href="#top"><img src="img/logo-white.webp" width="900" height="436" alt="Sola Church"></a>
+    <div><h3><span class="k" lang="ko">연락처</span><span class="e" lang="en">Contact</span></h3><p><a href="mailto:solaoakville@gmail.com">solaoakville@gmail.com</a></p><a class="tube" href="https://www.youtube.com/channel/UCTR-Vw4X6ky1jg4d2Bn0NDg" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.6v14.8c0 .8.9 1.3 1.6.9l11-7.4c.6-.4.6-1.3 0-1.7l-11-7.4C5.9 1.3 5 1.8 5 2.6z"/></svg><span class="k" lang="ko">유튜브 채널 보기</span><span class="e" lang="en">Our YouTube channel</span></a></div>
+    <div><h3><span class="k" lang="ko">예배</span><span class="e" lang="en">Services</span></h3><p><span class="k" lang="ko">첫 예배 1월 17일 오후 3시 30분<br>1월 24일부터 매 주일 오후 2시</span><span class="e" lang="en">First service: January 17, 3:30 p.m.<br>From January 24: Sundays, 2:00 p.m.</span></p></div>
+    <div><h3><span class="k" lang="ko">장소</span><span class="e" lang="en">Location</span></h3><p>340 Rebecca St<br>Oakville, ON L6K 1K3</p></div>
+  </div></footer>
+</section>
+
+<script>
+{
+  const root = document.querySelector('.hero'), grow = document.getElementById('grow'), last = document.getElementById('last');
+  const tall = matchMedia('(max-aspect-ratio:1/1),(max-width:820px)'), calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const kind = () => tall.matches ? 'p' : 'w';
+  const still = () => root.classList.add('still');            // the finished painting
+  last.src = `img/last-${kind()}.jpg`;
+  if (calm) still();
+  else {
+    grow.poster = `img/first-${kind()}.jpg`;
+    grow.src = `img/hero-${kind()}.mp4`;
+    grow.addEventListener('ended', still); grow.addEventListener('error', still);
+    grow.play().catch(still);
+    setTimeout(() => { if (grow.currentTime === 0) still(); }, 5000);   // too slow or blocked: show the finished painting
+  }
+  tall.addEventListener('change', () => { last.src = `img/last-${kind()}.jpg`; still(); });
+  // Korean / English: every text is in the page twice, <html lang> decides which one shows
+  const movie = document.getElementById('movie'), copy = document.getElementById('copy'), label = copy.innerHTML;
+  const setLang = l => {
+    document.documentElement.lang = l;
+    document.title = l === 'en' ? 'Sola Church Oakville' : 'Sola Church 옥빌';
+    for (const b of document.querySelectorAll('.lang button')) b.setAttribute('aria-pressed', b.dataset.l === l);
+    for (const e of document.querySelectorAll('[data-en]')) e.setAttribute(e.tagName === 'IMG' ? 'alt' : 'aria-label', e.dataset[l]);
+    const f = l === 'en' ? 'img/film-en.mp4' : 'img/film2.mp4';
+    if (movie.getAttribute('src') !== f) { movie.poster = l === 'en' ? 'img/poster-en.jpg' : 'img/poster2.jpg'; movie.src = f; }
+  };
+  let first = 'ko';
+  try { first = localStorage.getItem('sola-lang') || first; } catch {}
+  if (/^#(ko|en)$/.test(location.hash)) first = location.hash.slice(1);      // a link ending in #en opens the English version
+  setLang(first === 'en' ? 'en' : 'ko');
+  for (const b of document.querySelectorAll('.lang button')) b.addEventListener('click', () => { setLang(b.dataset.l); try { localStorage.setItem('sola-lang', b.dataset.l); } catch {} });
+  copy.addEventListener('click', async () => {
+    const en = document.documentElement.lang === 'en';
+    try { await navigator.clipboard.writeText('340 Rebecca St, Oakville, ON L6K 1K3'); copy.textContent = en ? 'Copied' : '복사했습니다'; }
+    catch { copy.textContent = en ? 'Press and hold the address to copy' : '주소를 길게 눌러 복사해 주세요'; }
+    setTimeout(() => { copy.innerHTML = label; }, 2500);
+  });
+  // the hero link starts the film with sound
+  document.getElementById('play').addEventListener('click', e => {
+    e.preventDefault(); const m = document.getElementById('movie');
+    document.getElementById('film').scrollIntoView({ behavior: calm ? 'auto' : 'smooth' });
+    m.play().catch(() => {}); m.focus({ preventScroll: true });
+  });
+}
+</script>
+</body>
+</html>
